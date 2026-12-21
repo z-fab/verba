@@ -1,0 +1,21 @@
+{
+  "name": "verba",
+  "owner": {
+    "name": "Fabricio Zillig"
+  },
+  "metadata": {
+    "description": "Marketplace do plugin verba.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "verba",
+      "description": "Transcrição e diarização 100% local (macOS Apple Silicon, Linux e Windows; mlx-whisper/faster-whisper + senko, sem tokens), com inferência assistida de falantes para reuniões em vídeo ou áudio.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Fabricio Zillig"
+      },
+      "source": "./"
+    }
+  ]
+}

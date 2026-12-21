@@ -1,0 +1,8 @@
+{
+  "name": "verba",
+  "version": "0.2.0",
+  "description": "Transcrição e diarização 100% local (macOS Apple Silicon, Linux e Windows; mlx-whisper/faster-whisper + senko, sem tokens), com inferência assistida de falantes para reuniões em vídeo ou áudio.",
+  "author": {
+    "name": "Fabricio Zillig"
+  }
+}
