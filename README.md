@@ -59,3 +59,7 @@ codex plugin add verba@verba
 Cursor: `agent plugin marketplace add https://github.com/z-fab/verba`. Antigravity: clone the repo and run `agy plugin install <path-to-clone>`.
 
 The plugin is also listed in the `zfab-skills` marketplace (`verba@zfab-skills`), where this repo is a git submodule.
+
+## License
+
+[MIT](LICENSE)
